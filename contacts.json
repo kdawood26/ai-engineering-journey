@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Karthik",
+        "phone": "9876500001",
+        "city": "Chennai"
+    },
+    {
+        "name": "Meena",
+        "phone": "9876500002",
+        "city": "Madurai"
+    },
+    {
+        "name": "Imran",
+        "phone": "9876500003",
+        "city": "Chennai"
+    }
+]
