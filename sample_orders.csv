@@ -1,0 +1,9 @@
+order_id,city,amount,status
+ORD001,Chennai,12000,Delivered
+ORD002,Bangalore,8500,Pending
+ORD003,Chennai,abc,Delivered
+ORD004,Hyderabad,7500,Shipped
+ORD005,Bangalore,6000,Delivered
+ORD006,Chennai,9000,Pending
+ORD007,Hyderabad,4000,Delivered
+ORD008,Mumbai,3000,Pending
